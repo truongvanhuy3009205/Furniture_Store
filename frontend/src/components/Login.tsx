@@ -86,6 +86,7 @@ const Login = () => {
 
         // Gọi API để kiểm tra hoặc tạo user trong DB
         const user = await loginWithGoogle(googleUser);
+        
         const formattedUser = {
           id: user.id,
           name: user.ho_ten,
@@ -162,4 +163,4 @@ const Login = () => {
   );
 };
 
-export default Login;
+export default Login; 

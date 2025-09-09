@@ -150,7 +150,7 @@ export default function CustomerList() {
               <button className="page-link py-2 px-3" onClick={() => goToPage(currentPage - 1)}>
                 &lt;
               </button>
-            </li>
+            </li> 
 
             {Array.from({ length: totalPages }, (_, i) => i + 1)
               .filter((n) =>
